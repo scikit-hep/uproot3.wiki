@@ -1,4 +1,4 @@
-# Collecting thoughts on a "migrating from Uproot 3" cheat sheet/migration guide
+# Collecting thoughts on a "Uproot 3 → Uproot 4" cheat sheet/migration guide
 
 Everyone is welcome to contribute!
 
