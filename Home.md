@@ -1,5 +1,3 @@
-# Collecting thoughts on a "Uproot 3 → Uproot 4" cheat sheet/migration guide
+I goofed up by putting the call for Uproot 3 → 4 hints here.
 
-Everyone is welcome to contribute!
-
-(I'll write that documentation, but anything you want to make sure gets into such a page, dump it here!)
+It should actually be on the [Uproot 4 wiki](https://github.com/scikit-hep/uproot4/wiki).
